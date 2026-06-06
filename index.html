@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>youn.so의 지도 모음</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="youn.so의 지도 모음">
+  <meta property="og:description" content="빵집·카페와 맛집 지도 모음">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <style>
+    @font-face {
+      font-family: 'Cafe24Surround';
+      src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2105_2@1.0/Cafe24Ssurround.woff') format('woff');
+      font-weight: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'NanumSquareRound';
+      src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_two@1.0/NanumSquareRound.woff') format('woff');
+      font-weight: normal;
+      font-display: swap;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'NanumSquareRound', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: linear-gradient(180deg, #fdf6ee 0%, #faf6f1 100%);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+      color: #2d2016;
+    }
+    .container {
+      max-width: 720px;
+      width: 100%;
+      text-align: center;
+    }
+    .header {
+      margin-bottom: 40px;
+    }
+    h1 {
+      font-family: 'Cafe24Surround', sans-serif;
+      font-size: 32px;
+      color: #d4803e;
+      margin-bottom: 10px;
+      letter-spacing: -0.5px;
+    }
+    .subtitle {
+      font-size: 14px;
+      color: #8a7a6d;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+    .card {
+      display: block;
+      padding: 32px 24px;
+      background: #fff;
+      border-radius: 18px;
+      box-shadow: 0 4px 16px rgba(80, 50, 20, 0.08);
+      text-decoration: none;
+      color: #2d2016;
+      transition: transform 0.2s, box-shadow 0.2s;
+      border: 2px solid transparent;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 32px rgba(80, 50, 20, 0.15);
+      border-color: #e8985a;
+    }
+    .card-emoji {
+      font-size: 48px;
+      margin-bottom: 12px;
+    }
+    .card-title {
+      font-family: 'Cafe24Surround', sans-serif;
+      font-size: 18px;
+      color: #d4803e;
+      margin-bottom: 6px;
+      letter-spacing: -0.3px;
+    }
+    .card-desc {
+      font-size: 13px;
+      color: #8a7a6d;
+      line-height: 1.5;
+    }
+    .footer {
+      text-align: center;
+      font-size: 12px;
+      color: #8a7a6d;
+    }
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      margin-bottom: 10px;
+    }
+    .footer-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      color: #8a7a6d;
+      text-decoration: none;
+      font-size: 13px;
+      transition: color 0.2s;
+    }
+    .footer-link:hover { color: #e6683c; }
+    @media (max-width: 540px) {
+      h1 { font-size: 24px; }
+      .cards { grid-template-columns: 1fr; gap: 14px; }
+      .card { padding: 24px 20px; }
+      .card-emoji { font-size: 40px; }
+      .card-title { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>youn.so의 지도 모음</h1>
+      <p class="subtitle">가고 싶은 카페와 맛집을 한 곳에</p>
+    </div>
+
+    <div class="cards">
+      <a class="card" href="https://sooyeon-11.github.io/bread-coffee/">
+        <div class="card-emoji">🥐</div>
+        <div class="card-title">빵굽는 지도, 커피 한 잔</div>
+        <div class="card-desc">카페 · 빵집 모음</div>
+      </a>
+      <a class="card" href="https://sooyeon-11.github.io/food-map/">
+        <div class="card-emoji">🍽️</div>
+        <div class="card-title">또갈 맛집지도</div>
+        <div class="card-desc">맛집 · 술집 모음</div>
+      </a>
+    </div>
+
+    <div class="footer">
+      <div class="footer-links">
+        <a href="https://www.instagram.com/xuvea2/" target="_blank" rel="noopener" class="footer-link">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/></svg>
+          @xuvea2
+        </a>
+        <a href="https://www.instagram.com/xujji_/" target="_blank" rel="noopener" class="footer-link">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/></svg>
+          @xujji_
+        </a>
+        <a href="https://blog.naver.com/xuvea2" target="_blank" rel="noopener" class="footer-link">
+          <svg width="14" height="14" viewBox="0 0 20 20"><path d="M13.5 10.6L6.3 2H2v16h4.5V9.4L13.7 18H18V2h-4.5v8.6z" fill="currentColor"/></svg>
+          Blog
+        </a>
+      </div>
+      <p>&copy; youn.so</p>
+    </div>
+  </div>
+</body>
+</html>
